@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TMS Test Suite">
+
+    <listeners>
+        <listener class-name="com.tmstesting.tmsapptesting.ui.util.TestListener" />
+    </listeners>
+
+    <test name="Login Test">
+        <classes>
+            <class name="com.tmstesting.tmsapptesting.tests.LoginTests"/>
+        </classes>
+    </test>
+</suite>
